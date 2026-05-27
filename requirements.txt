@@ -1,0 +1,6 @@
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.7
+seaborn>=0.12
+yfinance>=0.2
+vaderSentiment>=3.3
